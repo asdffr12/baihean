@@ -842,11 +842,10 @@ li { margin-bottom: 0.55em; }
 .zh body, body.zh { font-family: "PingFang SC", "Microsoft YaHei", var(--sans); }
 body.zh h1, body.zh h2, body.zh h3 { font-family: "Songti SC", "SimSun", var(--serif); letter-spacing: 0; }
 
-/* Reveal */
+/* Reveal — content is visible by default; animation is optional. */
 .reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.65s ease, transform 0.65s ease;
+  opacity: 1;
+  transform: none;
 }
 
 .reveal.is-visible {
