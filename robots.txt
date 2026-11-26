@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asdffr12.github.io/baihean/sitemap.xml
+Sitemap: https://wangzhonghao.tech/sitemap.xml
