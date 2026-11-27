@@ -67,7 +67,7 @@
         message
       ].join('\n');
 
-      const mailto = `mailto:asdffr12@hotmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mailto = `mailto:contact@wangzhonghao.tech?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       window.location.href = mailto;
 
       const status = document.querySelector('#form-status');
